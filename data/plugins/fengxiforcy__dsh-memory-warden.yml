@@ -1,0 +1,6 @@
+url: https://github.com/fengxiforcy/dsh-memory-warden
+name: fengxiforcy/dsh-memory-warden
+category: memory
+description:
+  en: Memory warden for DSH — monitors context pressure, grooms long-term memory before compaction, and watches session-log size.
+  zh: 记忆守夜人：监测上下文压力，在压缩前把值得记的事提炼进长期记忆，并盯着会话日志体积防止撑爆。
