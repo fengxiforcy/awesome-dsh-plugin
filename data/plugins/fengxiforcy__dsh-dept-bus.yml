@@ -1,0 +1,6 @@
+url: https://github.com/fengxiforcy/dsh-dept-bus
+name: fengxiforcy/dsh-dept-bus
+category: session
+description:
+  en: Inter-session message bus — one department agent can message another department session and wake it up to work, without a human relay.
+  zh: 部门消息总线：一个部门的 agent 可直接给另一个部门的会话发消息并唤起对方开工，无需人转达。
